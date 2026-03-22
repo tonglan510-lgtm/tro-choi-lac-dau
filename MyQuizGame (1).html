@@ -1,0 +1,1348 @@
+<html lang="en"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImY3ZjVhMTg0YTgyMWRjYTVmMDBlY2M0NDBmZGE3NGZmMjA4N2NkM2MiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNTUzODgyOTg4NTcwNjEzMjI5OCIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2E4NmU2NDhhOTA4Y2I3MDBfbnVtYmVyc19xdWl6Lmh0bWwtODUzIn0sImV4cCI6MTc3NDE3OTU3OSwiaWF0IjoxNzc0MTc1OTc5LCJhbGciOiJSUzI1NiJ9.ukTHzUHGqlj4u4OdCtitnWkaooaKy_WE2GgSeBEGMWFFrATTMWJCAg5RtrvGJeJOdOeUaNFAcVYTWSkMOg08mjw5X0sDPu6vzf7dGEXDtFZzThYnAaYIZQe3W1wnkchGBihq-c9muiXVVUk0svJovuEbNrYKHGrVoUnbfeKxVk4ICC37kbeQyXkuHJ2SdPXTzHns4EH9NwZPe6pQn68a7kv9DIiFwPVSfa3EMWnnqZAhdNOJW8AGi1ZDodYgkXB1HlRTOnpdidKo69xCiyfSNM9D6-whE0VMNHQCFi9qsfbi-k1dsn4P9Jlc98d0qd-a6FzeWZkDNib-g3a6TAvXHA","c_a86e648a908cb700_numbers_quiz.html-853")</script><script>(function(){'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+})();</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numbers 1-20 Head Tilt Quiz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js" crossorigin="anonymous"></script>
+    <!-- MediaPipe for Face Tracking -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.3" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&amp;family=Quicksand:wght@500;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #FFDEE9 0%, #B5FFFC 100%);
+            overflow: hidden;
+            touch-action: manipulation;
+        }
+        .title-font { font-family: 'Fredoka One', cursive; }
+        .bounce { animation: bounce 2s infinite; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        
+        .card-enter { animation: slideIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @keyframes slideIn { from { opacity: 0; transform: scale(0.8) translateY(50px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+        
+        .shake { animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both; }
+        @keyframes shake { 10%, 90% { transform: translate3d(-1px, 0, 0); } 20%, 80% { transform: translate3d(2px, 0, 0); } 30%, 50%, 70% { transform: translate3d(-4px, 0, 0); } 40%, 60% { transform: translate3d(4px, 0, 0); } }
+
+        .tilt-left-active { transform: rotate(-10deg) scale(1.1); border-color: #fbbf24 !important; box-shadow: 0 0 40px #fbbf24; }
+        .tilt-right-active { transform: rotate(10deg) scale(1.1); border-color: #a855f7 !important; box-shadow: 0 0 40px #a855f7; }
+        
+        #video-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 140px;
+            height: 100px;
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 4px solid white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            z-index: 100;
+            background: #000;
+        }
+        #webcam { transform: scaleX(-1); width: 100%; height: 100%; object-fit: cover; }
+        
+        .feedback-overlay {
+            position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+            z-index: 200; pointer-events: none; opacity: 0; transition: opacity 0.3s;
+        }
+        .feedback-overlay.active { opacity: 1; }
+
+        .custom-scroll::-webkit-scrollbar { width: 6px; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+
+        .img-container {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border-radius: 1.5rem;
+            background: #f8fafc;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.-right-6{right:-1.5rem}.-top-6{top:-1.5rem}.left-6{left:1.5rem}.right-6{right:1.5rem}.top-6{top:1.5rem}.z-40{z-index:40}.z-\[150\]{z-index:150}.z-\[200\]{z-index:200}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-8{margin-bottom:2rem}.mt-2{margin-top:0.5rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.mb-6{margin-bottom:1.5rem}.ml-2{margin-left:0.5rem}.block{display:block}.flex{display:flex}.hidden{display:none}.h-screen{height:100vh}.max-h-\[80vh\]{max-height:80vh}.max-h-full{max-height:100%}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-full{max-width:100%}.flex-1{flex:1 1 0%}.scale-125{--tw-scale-x:1.25;--tw-scale-y:1.25;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-4{gap:1rem}.gap-8{gap:2rem}.gap-2{gap:0.5rem}.overflow-y-auto{overflow-y:auto}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[2rem\]{border-radius:2rem}.rounded-\[3rem\]{border-radius:3rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-lg{border-radius:0.5rem}.border-2{border-width:2px}.border-4{border-width:4px}.border-8{border-width:8px}.border{border-width:1px}.border-dashed{border-style:dashed}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-green-400{--tw-border-opacity:1;border-color:rgb(74 222 128 / var(--tw-border-opacity, 1))}.border-green-500{--tw-border-opacity:1;border-color:rgb(34 197 94 / var(--tw-border-opacity, 1))}.border-red-500{--tw-border-opacity:1;border-color:rgb(239 68 68 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.border-yellow-400{--tw-border-opacity:1;border-color:rgb(250 204 21 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-green-500\/20{background-color:rgb(34 197 94 / 0.2)}.bg-red-500\/20{background-color:rgb(239 68 68 / 0.2)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-purple-100{--tw-bg-opacity:1;background-color:rgb(243 232 255 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.object-contain{object-fit:contain}.p-12{padding:3rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-8{padding:2rem}.p-2{padding:0.5rem}.px-12{padding-left:3rem;padding-right:3rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.pr-4{padding-right:1rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-6xl{font-size:3.75rem;line-height:1}.text-7xl{font-size:4.5rem;line-height:1}.text-8xl{font-size:6rem;line-height:1}.text-9xl{font-size:8rem;line-height:1}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.uppercase{text-transform:uppercase}.tracking-tight{letter-spacing:-0.025em}.tracking-widest{letter-spacing:0.1em}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-orange-500{--tw-text-opacity:1;color:rgb(249 115 22 / var(--tw-text-opacity, 1))}.text-pink-500{--tw-text-opacity:1;color:rgb(236 72 153 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-blue-200:hover{--tw-bg-opacity:1;background-color:rgb(191 219 254 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-green-600:hover{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}@media (min-width: 768px){.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-8xl{font-size:6rem;line-height:1}}</style></head>
+<body class="h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- Camera Preview -->
+    <div id="video-container">
+        <video id="webcam" autoplay="" playsinline=""></video>
+        <div id="tilt-indicator" class="absolute inset-0 border-4 border-transparent pointer-events-none transition-colors" style="border-color: transparent;"></div>
+    </div>
+
+    <!-- UI Header -->
+    <div class="fixed top-6 left-6 right-6 flex justify-between items-center z-40">
+        <div class="bg-white/90 backdrop-blur px-6 py-2 rounded-full shadow-lg border-4 border-yellow-400">
+            <span id="counter" class="text-2xl font-bold text-orange-500 tracking-tight">Question 2/20</span>
+        </div>
+        <button onclick="toggleEditor()" class="bg-white/90 p-3 rounded-full shadow-lg border-2 border-gray-200 hover:bg-gray-100 transition-colors">
+            ⚙️ Editor
+        </button>
+        <div class="bg-white/90 backdrop-blur px-6 py-2 rounded-full shadow-lg border-4 border-green-400">
+            <span id="score" class="text-2xl font-bold text-green-600">Score: 1</span>
+        </div>
+    </div>
+
+    <!-- Main Game Area -->
+    <main id="game-container" class="w-full max-w-2xl text-center transition-transform duration-300 card-enter" style="transform: rotate(0deg);">
+        <div id="question-box" class="bg-white rounded-[3rem] p-8 shadow-2xl border-8 border-white mb-8 relative">
+            <div class="absolute -top-6 -right-6 text-4xl bounce">✨</div>
+            
+            <!-- Question Image -->
+            <div class="img-container mb-4 shadow-inner border-2 border-dashed border-gray-200">
+                <img id="question-img" src="" alt="Question" class="max-w-full max-h-full object-contain hidden">
+                <span id="question-emoji" class="text-8xl">5️⃣</span>
+            </div>
+
+            <h2 id="question-text" class="text-4xl md:text-5xl title-font text-blue-600 mb-2">Is this number 5?</h2>
+            <p id="sub-text" class="text-xl text-gray-500 font-bold uppercase tracking-widest">Does it look right?</p>
+        </div>
+
+        <!-- Consistent Icon Answers -->
+        <div class="flex gap-8 justify-center items-center w-full">
+            <div id="choice-0" class="flex-1 bg-white p-8 rounded-3xl shadow-xl border-8 border-transparent transition-all duration-300">
+                <span class="block text-sm text-gray-400 mb-2 font-bold uppercase">Tilt Left</span>
+                <span class="text-7xl md:text-8xl">😊</span>
+                <p class="mt-2 font-bold text-green-500">HAPPY</p>
+            </div>
+            
+            <div id="choice-1" class="flex-1 bg-white p-8 rounded-3xl shadow-xl border-8 border-transparent transition-all duration-300">
+                <span class="block text-sm text-gray-400 mb-2 font-bold uppercase">Tilt Right</span>
+                <span class="text-7xl md:text-8xl">☹️</span>
+                <p class="mt-2 font-bold text-red-500">UPSET</p>
+            </div>
+        </div>
+        <p class="mt-8 text-gray-600 font-bold animate-pulse">Tilt your head Left or Right to choose!</p>
+    </main>
+
+    <!-- Question Editor -->
+    <div id="editor-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[150] flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-2xl rounded-[2rem] p-8 shadow-2xl max-h-[80vh] flex flex-col">
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-3xl title-font text-blue-600">Edit Questions</h2>
+                <button onclick="downloadSelf()" class="bg-blue-100 text-blue-600 text-sm font-bold px-4 py-2 rounded-xl hover:bg-blue-200 transition-colors">
+                    📥 Download as HTML
+                </button>
+            </div>
+            <div id="questions-list" class="flex-1 overflow-y-auto pr-4 custom-scroll">
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q1:</span>
+                        <input type="text" value="Is this number 1?" onchange="window.updateQData(0, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Look at the picture!" onchange="window.updateQData(0, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="1️⃣" onchange="window.updateQData(0, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(0, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(0, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(0, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q2:</span>
+                        <input type="text" value="Is this number 5?" onchange="window.updateQData(1, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Does it look right?" onchange="window.updateQData(1, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="5️⃣" onchange="window.updateQData(1, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(1, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(1, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(1, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q3:</span>
+                        <input type="text" value="Is this a 10?" onchange="window.updateQData(2, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Count the zeros!" onchange="window.updateQData(2, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔟" onchange="window.updateQData(2, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(2, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(2, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(2, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q4:</span>
+                        <input type="text" value="Is this 20?" onchange="window.updateQData(3, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Check carefully!" onchange="window.updateQData(3, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="2️⃣" onchange="window.updateQData(3, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(3, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(3, 'correct', 0)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(3, 'correct', 1)" class="ml-2 px-3 py-1 bg-red-500 text-white rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q5:</span>
+                        <input type="text" value="Is this 15?" onchange="window.updateQData(4, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="What do you think?" onchange="window.updateQData(4, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="1️⃣5️⃣" onchange="window.updateQData(4, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(4, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(4, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(4, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q6:</span>
+                        <input type="text" value="Is this 6?" onchange="window.updateQData(5, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(5, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(5, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(5, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(5, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(5, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q7:</span>
+                        <input type="text" value="Is this 7?" onchange="window.updateQData(6, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(6, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(6, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(6, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(6, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(6, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q8:</span>
+                        <input type="text" value="Is this 8?" onchange="window.updateQData(7, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(7, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(7, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(7, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(7, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(7, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q9:</span>
+                        <input type="text" value="Is this 9?" onchange="window.updateQData(8, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(8, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(8, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(8, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(8, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(8, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q10:</span>
+                        <input type="text" value="Is this 10?" onchange="window.updateQData(9, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(9, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(9, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(9, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(9, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(9, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q11:</span>
+                        <input type="text" value="Is this 11?" onchange="window.updateQData(10, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(10, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(10, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(10, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(10, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(10, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q12:</span>
+                        <input type="text" value="Is this 12?" onchange="window.updateQData(11, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(11, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(11, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(11, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(11, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(11, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q13:</span>
+                        <input type="text" value="Is this 13?" onchange="window.updateQData(12, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(12, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(12, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(12, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(12, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(12, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q14:</span>
+                        <input type="text" value="Is this 14?" onchange="window.updateQData(13, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(13, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(13, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(13, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(13, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(13, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q15:</span>
+                        <input type="text" value="Is this 15?" onchange="window.updateQData(14, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(14, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(14, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(14, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(14, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(14, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q16:</span>
+                        <input type="text" value="Is this 16?" onchange="window.updateQData(15, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(15, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(15, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(15, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(15, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(15, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q17:</span>
+                        <input type="text" value="Is this 17?" onchange="window.updateQData(16, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(16, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(16, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(16, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(16, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(16, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q18:</span>
+                        <input type="text" value="Is this 18?" onchange="window.updateQData(17, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(17, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(17, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(17, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(17, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(17, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q19:</span>
+                        <input type="text" value="Is this 19?" onchange="window.updateQData(18, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(18, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(18, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(18, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(18, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(18, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q20:</span>
+                        <input type="text" value="Is this 20?" onchange="window.updateQData(19, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="Choose the happy icon for YES!" onchange="window.updateQData(19, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="🔢" onchange="window.updateQData(19, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(19, 'isEmoji', false)" class="px-3 rounded-lg text-xs bg-purple-100 text-purple-600">
+                            Emoji Mode
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(19, 'correct', 0)" class="ml-2 px-3 py-1 bg-green-500 text-white rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(19, 'correct', 1)" class="ml-2 px-3 py-1 bg-gray-200 rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            </div>
+            <div class="flex gap-4 mt-6">
+                <button onclick="saveQuestions()" class="flex-1 bg-green-500 text-white font-bold py-4 rounded-2xl hover:bg-green-600 transition-colors">SAVE &amp; RESTART</button>
+                <button onclick="toggleEditor()" class="px-8 bg-gray-200 font-bold rounded-2xl">CLOSE</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback -->
+    <div id="correct-overlay" class="feedback-overlay bg-green-500/20">
+        <div class="bg-white p-12 rounded-[3rem] shadow-2xl border-8 border-green-500 scale-125">
+            <h1 class="text-6xl title-font text-green-600">CHÍNH XÁC! 🌟</h1>
+        </div>
+    </div>
+
+    <div id="wrong-overlay" class="feedback-overlay bg-red-500/20">
+        <div class="bg-white p-12 rounded-[3rem] shadow-2xl border-8 border-red-500">
+            <h1 class="text-4xl title-font text-red-600">HÃY CHỌN LẠI NÀO! ❤️</h1>
+        </div>
+    </div>
+
+    <div id="finish-screen" class="hidden fixed inset-0 bg-white z-[200] flex flex-col items-center justify-center p-8 text-center">
+        <h1 class="text-7xl title-font text-pink-500 mb-4">HOÀN THÀNH!</h1>
+        <div class="text-9xl title-font text-yellow-400 mb-8" id="final-score-val">0/20</div>
+        <button onclick="location.reload()" class="bg-blue-500 text-white text-3xl font-bold px-12 py-6 rounded-full shadow-2xl">CHƠI LẠI</button>
+    </div>
+
+    <script type="module">
+        // Import vision tasks specifically
+        import { FaceLandmarker, FilesetResolver } from "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.3";
+
+        let faceLandmarker;
+        const video = document.getElementById("webcam");
+        const tiltIndicator = document.getElementById("tilt-indicator");
+
+        // --- Data Handling ---
+        let questions = JSON.parse(localStorage.getItem('quiz_questions_v2')) || [
+            { q: "Is this number 1?", sub: "Look at the picture!", img: "1️⃣", isEmoji: true, correct: 0 },
+            { q: "Is this number 5?", sub: "Does it look right?", img: "5️⃣", isEmoji: true, correct: 0 },
+            { q: "Is this a 10?", sub: "Count the zeros!", img: "🔟", isEmoji: true, correct: 0 },
+            { q: "Is this 20?", sub: "Check carefully!", img: "2️⃣", isEmoji: true, correct: 1 },
+            { q: "Is this 15?", sub: "What do you think?", img: "1️⃣5️⃣", isEmoji: true, correct: 0 },
+            ...Array.from({length: 15}, (_, i) => ({
+                q: `Is this ${i+6}?`,
+                sub: "Choose the happy icon for YES!",
+                img: "🔢",
+                isEmoji: true,
+                correct: 0
+            }))
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let isProcessing = false;
+        let tiltCooldown = false;
+
+        // --- Editor Functions ---
+        window.toggleEditor = () => {
+            const modal = document.getElementById('editor-modal');
+            if (modal.classList.contains('hidden')) {
+                renderEditor();
+                modal.classList.remove('hidden');
+            } else {
+                modal.classList.add('hidden');
+            }
+        };
+
+        window.downloadSelf = () => {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'MyQuizGame.html';
+            document.body.appendChild(a);
+            a.click();
+            window.URL.revokeObjectURL(url);
+            document.body.removeChild(a);
+        };
+
+        function renderEditor() {
+            const list = document.getElementById('questions-list');
+            list.innerHTML = questions.map((item, i) => `
+                <div class="mb-6 p-4 border-2 border-gray-100 rounded-2xl bg-gray-50">
+                    <div class="flex gap-2 items-center mb-2">
+                        <span class="font-bold text-blue-500">Q${i+1}:</span>
+                        <input type="text" value="${item.q}" onchange="window.updateQData(${i}, 'q', this.value)" class="flex-1 p-2 border rounded-lg" placeholder="Question Title">
+                    </div>
+                    <div class="mb-2">
+                        <input type="text" value="${item.sub}" onchange="window.updateQData(${i}, 'sub', this.value)" class="w-full p-2 border rounded-lg text-sm" placeholder="Sub-text/Instruction">
+                    </div>
+                    <div class="mb-2 flex gap-2">
+                        <input type="text" value="${item.img}" onchange="window.updateQData(${i}, 'img', this.value)" class="flex-1 p-2 border rounded-lg text-sm font-mono" placeholder="Image URL or Emoji">
+                        <button onclick="window.updateQData(${i}, 'isEmoji', ${!item.isEmoji})" class="px-3 rounded-lg text-xs ${item.isEmoji ? 'bg-purple-100 text-purple-600' : 'bg-blue-100 text-blue-600'}">
+                            ${item.isEmoji ? 'Emoji Mode' : 'URL Mode'}
+                        </button>
+                    </div>
+                    <div class="text-xs font-bold text-gray-500">Correct Answer: 
+                        <button onclick="window.updateQData(${i}, 'correct', 0)" class="ml-2 px-3 py-1 ${item.correct === 0 ? 'bg-green-500 text-white' : 'bg-gray-200'} rounded-full">😊 Happy</button>
+                        <button onclick="window.updateQData(${i}, 'correct', 1)" class="ml-2 px-3 py-1 ${item.correct === 1 ? 'bg-red-500 text-white' : 'bg-gray-200'} rounded-full">☹️ Upset</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        window.updateQData = (index, field, value) => {
+            questions[index][field] = value;
+            renderEditor();
+        };
+
+        window.saveQuestions = () => {
+            localStorage.setItem('quiz_questions_v2', JSON.stringify(questions));
+            location.reload();
+        };
+
+        // --- Game Logic ---
+        function loadQuestion() {
+            const q = questions[currentQuestion];
+            document.getElementById('counter').innerText = `Question ${currentQuestion + 1}/${questions.length}`;
+            document.getElementById('question-text').innerText = q.q;
+            document.getElementById('sub-text').innerText = q.sub;
+            
+            const imgEl = document.getElementById('question-img');
+            const emojiEl = document.getElementById('question-emoji');
+
+            if (q.isEmoji) {
+                imgEl.classList.add('hidden');
+                emojiEl.classList.remove('hidden');
+                emojiEl.innerText = q.img;
+            } else {
+                emojiEl.classList.add('hidden');
+                imgEl.classList.remove('hidden');
+                imgEl.src = q.img;
+                imgEl.onerror = () => { emojiEl.classList.remove('hidden'); emojiEl.innerText = '⚠️'; imgEl.classList.add('hidden'); };
+            }
+            
+            const container = document.getElementById('game-container');
+            container.classList.remove('card-enter');
+            void container.offsetWidth;
+            container.classList.add('card-enter');
+            isProcessing = false;
+        }
+
+        function checkAnswer(index) {
+            if (isProcessing || tiltCooldown) return;
+            isProcessing = true;
+
+            const q = questions[currentQuestion];
+            const isCorrect = index === q.correct;
+
+            if (isCorrect) {
+                score++;
+                document.getElementById('score').innerText = `Score: ${score}`;
+                showFeedback('correct');
+                confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+                
+                setTimeout(() => {
+                    currentQuestion++;
+                    if (currentQuestion < questions.length) {
+                        loadQuestion();
+                    } else {
+                        showFinish();
+                    }
+                }, 1500);
+            } else {
+                showFeedback('wrong');
+                document.getElementById('game-container').classList.add('shake');
+                setTimeout(() => {
+                    document.getElementById('game-container').classList.remove('shake');
+                    isProcessing = false;
+                }, 1000);
+            }
+        }
+
+        function showFeedback(type) {
+            const overlay = document.getElementById(type + '-overlay');
+            overlay.classList.add('active');
+            setTimeout(() => overlay.classList.remove('active'), 1200);
+        }
+
+        function showFinish() {
+            document.getElementById('final-score-val').innerText = `${score}/${questions.length}`;
+            document.getElementById('finish-screen').classList.remove('hidden');
+        }
+
+        // --- Head Tracking ---
+        async function initFaceTracking() {
+            try {
+                const filesetResolver = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.3/wasm");
+                faceLandmarker = await FaceLandmarker.createFromOptions(filesetResolver, {
+                    baseOptions: { 
+                        modelAssetPath: "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task", 
+                        delegate: "GPU" 
+                    },
+                    runningMode: "VIDEO",
+                    numFaces: 1
+                });
+                startWebcam();
+            } catch (error) {
+                console.error("FaceLandmarker failed to initialize:", error);
+            }
+        }
+
+        async function startWebcam() {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({ video: true });
+                video.srcObject = stream;
+                video.addEventListener("loadeddata", predictWebcam);
+            } catch (err) { 
+                console.error("Camera access denied", err); 
+            }
+        }
+
+        async function predictWebcam() {
+            if (!faceLandmarker || video.readyState < 2) {
+                requestAnimationFrame(predictWebcam);
+                return;
+            }
+
+            const results = faceLandmarker.detectForVideo(video, performance.now());
+            const choice0 = document.getElementById('choice-0');
+            const choice1 = document.getElementById('choice-1');
+            const container = document.getElementById('game-container');
+
+            if (results.faceLandmarks && results.faceLandmarks.length > 0) {
+                const landmarks = results.faceLandmarks[0];
+                // Difference between left and right eye corners to detect tilt
+                const tilt = landmarks[33].y - landmarks[263].y;
+                const threshold = 0.04;
+
+                if (tilt > threshold) { // Right
+                    tiltIndicator.style.borderColor = "#f43f5e";
+                    choice1.classList.add('tilt-right-active');
+                    choice0.classList.remove('tilt-left-active');
+                    container.style.transform = "rotate(5deg)";
+                    triggerAnswer(1);
+                } else if (tilt < -threshold) { // Left
+                    tiltIndicator.style.borderColor = "#22c55e";
+                    choice0.classList.add('tilt-left-active');
+                    choice1.classList.remove('tilt-right-active');
+                    container.style.transform = "rotate(-5deg)";
+                    triggerAnswer(0);
+                } else {
+                    tiltIndicator.style.borderColor = "transparent";
+                    choice0.classList.remove('tilt-left-active');
+                    choice1.classList.remove('tilt-right-active');
+                    container.style.transform = "rotate(0deg)";
+                    tiltCooldown = false;
+                }
+            }
+            requestAnimationFrame(predictWebcam);
+        }
+
+        function triggerAnswer(idx) {
+            if (!tiltCooldown && !isProcessing) {
+                checkAnswer(idx);
+                tiltCooldown = true;
+            }
+        }
+
+        // Use standard window load event
+        window.addEventListener('load', () => {
+            loadQuestion();
+            initFaceTracking();
+        });
+    </script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.3/wasm/vision_wasm_internal.js" crossorigin="anonymous"></script></body></html>
